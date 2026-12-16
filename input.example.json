@@ -1,0 +1,12 @@
+{
+  "apps": [
+    "https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580"
+  ],
+  "countries": [
+    "us"
+  ],
+  "includeDetails": true,
+  "includeReviews": true,
+  "maxReviewsPerApp": 50,
+  "maxResults": 100
+}
