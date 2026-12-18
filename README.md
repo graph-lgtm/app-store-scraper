@@ -106,6 +106,8 @@ One row per result. Fields in the sample: `appId`, `appName`, `country`, `date`,
 
 [`output.sample.json`](output.sample.json) holds a few real rows from a recent run, with personal fields blanked and long texts shortened.
 
+**Full sample dataset:** [App Store reviews of finance apps, five storefronts (December 2026)](https://huggingface.co/datasets/wferewrgg/app-store-finance-reviews-2026-12) on Hugging Face: 4,973 reviews and 281 app rows from one run of this Actor, reviewer names removed, with the input that produced them in the dataset card. Open it in the Hugging Face viewer to see what the columns look like at scale before you run anything.
+
 ## Run it on a schedule
 
 In Apify Console open the Actor, choose **Schedules**, pick the interval and save the input. Add a webhook or an integration (Slack, email, Google Sheets, Make, Zapier, n8n) under **Integrations** to get the new rows where you work. The [Apify integrations docs](https://docs.apify.com/platform/integrations) list the options.
